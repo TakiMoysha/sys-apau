@@ -1,0 +1,26 @@
+[package]
+name = "sys-apau"
+version = "0.1.0"
+edition = "2024"
+authors = ["TakiMoysha <mpwema782@gmail.com>"]
+description = "Systemic monitoring program for Wayland (smp), inspired conky and randy."
+homepage = "https://github.com/takimoysha/smp-wayland"
+repository = "https://github.com/takimoysha/smp-wayland"
+readme = "README.md"
+license = "GPL-3.0"
+exclude = ["/scripts/*"]
+include = ["static/*"]
+
+[dependencies]
+iced = "0.14.0"
+serde = "1.0.228"
+clap = { version = "4.5.60", features = ["derive"] }
+directories = "6.0.0"
+
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+panic = 'abort'
+lto = true
+overflow-checks = false
