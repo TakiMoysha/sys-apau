@@ -14,8 +14,10 @@ include = ["static/*"]
 [dependencies]
 iced = "0.14.0"
 serde = "1.0.228"
-clap = { version = "4.5.60", features = ["derive"] }
+clap = { version = "4.5.60", features = ["cargo", "derive"] }
 directories = "6.0.0"
+env_logger = "0.11.9"
+log = "0.4.29"
 
 
 [profile.release]
