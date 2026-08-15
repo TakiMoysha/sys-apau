@@ -17,3 +17,8 @@ Scaling gov to `performance` and pinning the run to a particular CPU with `tasks
 cargo bench --norun # build with all cpu
 taskset 0x4 cargo bench # pin bench to CPU 0x4
 ```
+
+## TODO
+
+- [ ] PKGBUILD
+- [ ] git-cliff or changelog

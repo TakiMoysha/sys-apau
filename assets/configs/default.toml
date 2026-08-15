@@ -10,7 +10,7 @@ title = "System:"
 
 [[ui.widget]]
 name = "uname"
-template = "[{{ .hostname }}:{{ .kernel }}]"
+template = "[{{ .hostname }}:{{ .kernel }se}]"
 
 [[ui.widget]]
 name = "uptime"
