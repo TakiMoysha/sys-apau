@@ -1,20 +1,19 @@
-# Develop
+# System Widgets Helper
 
-## Cliff
+Inspired by conky, i3status and randy.
 
-- feat
-- fix
-- perf
-- refactor
-- docs
-- style
-- test
-- build
-- ci
-- chore
-- revert
+- `uname` - info about system
+- `uptime` - just uptime of system
 
-```schema
-feat(auth): add login page
-fix(api): fix api error
+- `anomaly` - high cpu/io-read/io-write performance (`iostat -xh 2`)
+
+
+
+## Benches
+
+Scaling gov to `performance` and pinning the run to a particular CPU with `taskset`.
+
+```bash
+cargo bench --norun # build with all cpu
+taskset 0x4 cargo bench # pin bench to CPU 0x4
 ```

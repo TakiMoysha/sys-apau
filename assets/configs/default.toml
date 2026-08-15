@@ -1,0 +1,31 @@
+[theme]
+name = "default"
+
+[theme.overrides]
+base_opacity = 0.8
+font_family = "Liberation Mono, monospace"
+
+[[ui]]
+title = "System:"
+
+[[ui.widget]]
+name = "uname"
+template = "[{{ .hostname }}:{{ .kernel }}]"
+
+[[ui.widget]]
+name = "uptime"
+tmeplate = "{{ .uptime }}"
+
+[[ui]]
+name = "Monitorin"
+
+[[ui.widget]]
+name = "cpu"
+template = "[CPU: {{ .usage }}%]"
+
+[[ui]]
+name = "anomaly"
+
+[[ui.widget]]
+name = "anomaly"
+template = "[{{ .name }} : {{ metric }}]"

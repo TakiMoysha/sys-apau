@@ -2,27 +2,36 @@
 name = "sys-apau"
 version = "0.1.0"
 edition = "2024"
-authors = ["TakiMoysha <mpwema782@gmail.com>"]
-description = "Systemic monitoring program for Wayland (smp), inspired conky and randy."
-homepage = "https://github.com/takimoysha/smp-wayland"
-repository = "https://github.com/takimoysha/smp-wayland"
+description = ""
 readme = "README.md"
+homepage = "..."
+repository = "..."
 license = "GPL-3.0"
 exclude = ["/scripts/*"]
 include = ["static/*"]
 
-[dependencies]
-iced = "0.14.0"
-serde = "1.0.228"
-clap = { version = "4.5.60", features = ["cargo", "derive"] }
-directories = "6.0.0"
-env_logger = "0.11.9"
-log = "0.4.29"
+[[bench]]
+name = "proc"
 
+[dependencies]
+clap = { version = "4.5", features = ["cargo", "derive"] }
+directories = "6.0"
+env_logger = "0.11"
+iced = "0.14"
+log = "0.4"
+serde = "1.0"
+toml = "1.1"
+
+# WIP: 
+sensors = { version = "0.2", optional = true }
+nvml-wrapper = { version = "0.12", optional = true }
+
+[dev-dependencies]
+criterion = "0.8.2"
 
 [profile.release]
 opt-level = 3
-codegen-units = 1
-panic = 'abort'
-lto = true
 overflow-checks = false
+lto = true
+panic = "abort"
+codegen-units = 1
